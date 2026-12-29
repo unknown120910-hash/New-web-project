@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>My study progress dashboard</title>
+  <style>
+    body { background-color: darkseagreen; font-family:lightgreen;}
+    .jumbotoron { background-color: palevioletred; border-left: 6px solid pink;}
+    .jumbotoron h1 {color:hotpink; }
+    .section-title {color: deeppink; margin-top: 30px; margin-bottom:15px;}
+    p {font-weight: bold; margin-bottom: 5px;}
+  </style>
+</head>
+<body>
+<div class="jombotoron jumbotoron-fluid">
+    <div class="container">
+        <h1> My study progress dashboard</h1>
+        <p class="lead"> Track your subjects,completed lessons,and learning progress in one place.</p>
+        <button class="btn btn-primary">Math</button>
+        <butoon class="btn btn-warning">Science</butoon>
+        <button class="btn btn-success">Hindi</button>
+        <button class="btn btn-danger">English</button>
+    </div>
+</div>
+<div class="container">
+    <h2 class="section-title">Lessons completed<span class=badge badge-danger>24</span></h2>\
+    <p>Math <span class="badge badge-primary">8 lessons</span></p>
+    <p>Science <span class="badge badge-success">6 lessons</span></p>
+    <p>Hindi <span class="badge badge-danger">5 lessons</span>
+        <p>English <span class="badge badge-info">5 lessons</span></p>
+        <h2 class="section-title">Subject progress </h2>
+        <p>Math</p>
+        <div class="progress mb3">
+            <div class="progress-bar bg-primary" Style="width:80%"> 80%</div>
+        </div>
+<p>Science</p>
+<div class="progress mb3">
+    <div class="progress-bar bg-success" Style="width:70%"> 70%</div>
+</div>
+<p>Hindi</p>
+<div class="progress mb3">
+    <div class="progress-bar bg-danger" Style="width:90%"> 90%</div>
+</div>
+<p>English</p>
+<div class="progress mb3">
+    <div class="progress-bar bg-info" Style="width:60%"></div>
+</div>
+</div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+  </html>
